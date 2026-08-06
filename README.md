@@ -1,6 +1,6 @@
 <!-- TITLE & ANIMATION -->
 <h1 align="center" style="font-size: 48px;">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=38&pause=1500&color=00B4D8&width=680&lines=👋+Hi%2C+I'm+Charles+Alchemy;AI+%26+ML+Engineer+%7C+Data+%26+MLOps+Lead;GenAI+%26+LLM+Specialist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=38&pause=1500&color=00B4D8&width=680&lines=👋+Hi%2C+I'm+Antonio+Gaskin;AI+%26+ML+Engineer+%7C+Data+%26+MLOps+Lead;GenAI+%26+LLM+Specialist" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">🚀 AI/ML Engineer | Data & MLOps Lead | Generative AI / LLM Specialist</h3>
