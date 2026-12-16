@@ -17,8 +17,7 @@ As an AI/ML engineer, I focus on reliable model delivery, data-driven pipelines,
 - 🌱 Experienced in **retrieval-augmented generation**, **prompt engineering**, and **model evaluation**
 - 🧩 Strong background in **data platforms**, **feature engineering**, **training automation**, and **monitoring**
 - 💬 Ask me about: `AI system design`, `MLOps`, `GenAI`, `LLM applications`, `Data engineering`
-- 📫 Email: [tonygaskin.business@gmail.com](mailto:tonygaskin.business@gmail.com)
-- 🧬 GitHub: [antonio-gaskin](https://github.com/antonio-gaskin)
+
 
 ---
 
@@ -125,14 +124,6 @@ As an AI/ML engineer, I focus on reliable model delivery, data-driven pipelines,
 
 ---
 
-### 🛰️ Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/antonio-gaskin-8563ba57"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:tonygaskin.business@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/></a>
-</p>
-
----
 
 ### 🌌 The Future of Intelligence
 
